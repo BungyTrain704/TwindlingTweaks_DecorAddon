@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ttweaksdecor:block/obsidian_brick_slab"
+    },
+    "type=double": {
+      "model": "ttweaksdecor:block/obsidian_bricks"
+    },
+    "type=top": {
+      "model": "ttweaksdecor:block/obsidian_brick_slab_top"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ttweaksdecor:luminium_pillar"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:luminium_pillar_slab",
+    "count": 3
+  }
+}

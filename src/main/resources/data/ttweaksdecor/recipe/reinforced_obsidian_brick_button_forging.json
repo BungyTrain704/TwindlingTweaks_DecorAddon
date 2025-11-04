@@ -1,0 +1,21 @@
+{
+  "type": "twindlingtweaks:forging",
+  "id": "twindlingtweaks:forging",
+  "group": "twindlingtweaks:obsidian_forger_recipes",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "twindlingtweaks:above_diamond_hammers"
+    },
+    {
+      "item": "ttweaksdecor:obsidian_brick_button"
+    },
+    {
+      "item": "twindlingtweaks:reinforced_alluminite_ingot"
+    }
+  ],
+  "output": {
+    "id": "ttweaksdecor:reinforced_obsidian_brick_button",
+    "Count": 1
+  }
+}

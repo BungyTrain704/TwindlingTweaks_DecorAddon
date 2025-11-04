@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "twindlingtweaks:reinforced_obsidian"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:reinforced_obsidian_pressure_plate",
+    "count": 1
+  }
+}

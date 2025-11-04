@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ttweaksdecor:luminium_bricks"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:luminium_brick_stairs",
+    "count": 4
+  }
+}

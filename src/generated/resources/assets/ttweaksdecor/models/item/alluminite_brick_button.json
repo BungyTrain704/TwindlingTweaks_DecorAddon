@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "ttweaksdecor:block/alluminite_bricks"
+  }
+}

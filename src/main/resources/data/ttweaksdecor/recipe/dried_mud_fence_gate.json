@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "IBI"
+  ],
+  "key": {
+    "B": {
+      "item": "twindlingtweaks:dried_mud_block"
+    },
+    "I": {
+      "item": "twindlingtweaks:dried_mud_ball"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:dried_mud_fence_gate",
+    "count": 1
+  }
+}

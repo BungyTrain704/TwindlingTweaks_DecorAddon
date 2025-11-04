@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ttweaksdecor:block/luminium_pillar_top",
+    "side": "ttweaksdecor:block/luminium_pillar"
+  }
+}

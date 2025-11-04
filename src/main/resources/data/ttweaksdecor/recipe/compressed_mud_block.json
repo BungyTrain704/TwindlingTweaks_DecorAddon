@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ttweaksdecor:compressed_mud_ball"
+    }
+  },
+  "result": {
+    "id": "twindlingtweaks:compressed_mud_block",
+    "count": 1
+  }
+}

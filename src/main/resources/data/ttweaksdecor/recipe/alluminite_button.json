@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "twindlingtweaks:alluminite_block"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:alluminite_button",
+    "count": 1
+  }
+}

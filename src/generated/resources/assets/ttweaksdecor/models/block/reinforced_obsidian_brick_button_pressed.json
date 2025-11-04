@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "ttweaksdecor:block/reinforced_obsidian_bricks"
+  }
+}

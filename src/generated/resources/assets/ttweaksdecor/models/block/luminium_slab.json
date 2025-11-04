@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "twindlingtweaks:block/luminium_block",
+    "side": "twindlingtweaks:block/luminium_block",
+    "top": "twindlingtweaks:block/luminium_block"
+  }
+}

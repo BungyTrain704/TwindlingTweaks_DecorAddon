@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "ttweaksdecor:block/reinforced_obsidian_bricks",
+    "side": "ttweaksdecor:block/reinforced_obsidian_bricks",
+    "top": "ttweaksdecor:block/reinforced_obsidian_bricks"
+  }
+}

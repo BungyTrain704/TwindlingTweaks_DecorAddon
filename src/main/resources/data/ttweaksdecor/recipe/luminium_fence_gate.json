@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "IBI"
+  ],
+  "key": {
+    "B": {
+      "item": "twindlingtweaks:luminium_block"
+    },
+    "I": {
+      "item": "twindlingtweaks:luminium_gem"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:luminium_fence_gate",
+    "count": 1
+  }
+}

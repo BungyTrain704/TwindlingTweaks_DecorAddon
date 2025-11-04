@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate",
+  "textures": {
+    "texture": "ttweaksdecor:block/reinforced_obsidian_bricks"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,flower_amount=1": {
+      "model": "twindlingtweaks:block/catalpa_flowers"
+    },
+    "facing=east,flower_amount=2": {
+      "model": "twindlingtweaks:block/catalpa_flowers_2",
+      "y": 90
+    },
+    "facing=east,flower_amount=3": {
+      "model": "twindlingtweaks:block/catalpa_flowers_3",
+      "y": 180
+    },
+    "facing=east,flower_amount=4": {
+      "model": "twindlingtweaks:block/catalpa_flowers_4",
+      "y": 270
+    },
+    "facing=north,flower_amount=1": {
+      "model": "twindlingtweaks:block/catalpa_flowers"
+    },
+    "facing=north,flower_amount=2": {
+      "model": "twindlingtweaks:block/catalpa_flowers_2",
+      "y": 90
+    },
+    "facing=north,flower_amount=3": {
+      "model": "twindlingtweaks:block/catalpa_flowers_3",
+      "y": 180
+    },
+    "facing=north,flower_amount=4": {
+      "model": "twindlingtweaks:block/catalpa_flowers_4",
+      "y": 270
+    },
+    "facing=south,flower_amount=1": {
+      "model": "twindlingtweaks:block/catalpa_flowers"
+    },
+    "facing=south,flower_amount=2": {
+      "model": "twindlingtweaks:block/catalpa_flowers_2",
+      "y": 90
+    },
+    "facing=south,flower_amount=3": {
+      "model": "twindlingtweaks:block/catalpa_flowers_3",
+      "y": 180
+    },
+    "facing=south,flower_amount=4": {
+      "model": "twindlingtweaks:block/catalpa_flowers_4",
+      "y": 270
+    },
+    "facing=west,flower_amount=1": {
+      "model": "twindlingtweaks:block/catalpa_flowers"
+    },
+    "facing=west,flower_amount=2": {
+      "model": "twindlingtweaks:block/catalpa_flowers_2",
+      "y": 90
+    },
+    "facing=west,flower_amount=3": {
+      "model": "twindlingtweaks:block/catalpa_flowers_3",
+      "y": 180
+    },
+    "facing=west,flower_amount=4": {
+      "model": "twindlingtweaks:block/catalpa_flowers_4",
+      "y": 270
+    }
+  }
+}

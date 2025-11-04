@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "ttweaksdecor:block/alluminite_bricks"
+  }
+}

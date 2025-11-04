@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "ttweaksdecor:block/cut_alluminite_pillar",
+    "side": "ttweaksdecor:block/cut_alluminite_pillar",
+    "top": "ttweaksdecor:block/cut_alluminite_pillar"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "ttweaksdecor:block/luminium_bricks"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "values": [
+    "ttweaksdecor:alluminite_wall",
+    "ttweaksdecor:alluminite_brick_wall",
+    "ttweaksdecor:alluminite_pillar_wall",
+    "ttweaksdecor:luminium_wall",
+    "ttweaksdecor:luminium_brick_wall",
+    "ttweaksdecor:luminium_pillar_wall",
+    "ttweaksdecor:dried_mud_wall",
+    "ttweaksdecor:dried_mud_brick_wall",
+    "ttweaksdecor:compressed_mud_wall",
+    "ttweaksdecor:compressed_mud_brick_wall",
+    "ttweaksdecor:obsidian_wall",
+    "ttweaksdecor:obsidian_brick_wall",
+    "ttweaksdecor:reinforced_obsidian_wall",
+    "ttweaksdecor:reinforced_obsidian_brick_wall"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "ttweaksdecor:block/compressed_mud_bricks",
+    "side": "ttweaksdecor:block/compressed_mud_bricks",
+    "top": "ttweaksdecor:block/compressed_mud_bricks"
+  }
+}

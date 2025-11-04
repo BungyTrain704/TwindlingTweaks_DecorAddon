@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ttweaksdecor:alluminite_pillar"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:alluminite_pillar_stairs",
+    "count": 4
+  }
+}

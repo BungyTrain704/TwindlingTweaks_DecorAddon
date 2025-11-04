@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "IBI"
+  ],
+  "key": {
+    "B": {
+      "item": "ttweaksdecor:compressed_mud_bricks"
+    },
+    "I": {
+      "item": "ttweaksdecor:compressed_mud_ball"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:compressed_mud_brick_fence_gate",
+    "count": 1
+  }
+}

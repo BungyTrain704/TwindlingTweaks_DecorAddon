@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BIB",
+    "BIB"
+  ],
+  "key": {
+    "B": {
+      "item": "ttweaksdecor:dried_mud_bricks"
+    },
+    "I": {
+      "item": "twindlingtweaks:dried_mud_ball"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:dried_mud_brick_fence",
+    "count": 3
+  }
+}

@@ -1,0 +1,9 @@
+// 1.21.1	2025-09-04T16:30:14.0060591	Tags for minecraft:block mod id ttweaksdecor
+f1e60b4df012af626429221e86c7e2c8c6745430 data/minecraft/tags/block/fences.json
+aaa1c54b4ed34f72e88980714afd4fe2f735ec9d data/minecraft/tags/block/fence_gates.json
+8104311eec7e5ade5efe84d9240b08c50b9eeae7 data/minecraft/tags/block/mineable/pickaxe.json
+964965859566782c9161bb4272b426a9e3afad74 data/minecraft/tags/block/mineable/shovel.json
+121a93ca712b1cce9a1d0f0d8a80ccecc06fae5a data/minecraft/tags/block/needs_diamond_tool.json
+2b30904384d0117b5b6b18db97f0d424d901e276 data/minecraft/tags/block/needs_iron_tool.json
+d508c9f9b54f3fa56d8579b9c51d16cb99dfab9b data/minecraft/tags/block/walls.json
+442f24daa7775850d49fb896d35cd8f27929532a data/twindlingtweaks/tags/block/needs_obsidian_tool.json
