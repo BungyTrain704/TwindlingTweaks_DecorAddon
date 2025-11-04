@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ttweaksdecor:block/cut_luminium_pillar"
+  }
+}

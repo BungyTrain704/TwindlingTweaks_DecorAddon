@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "IBI"
+  ],
+  "key": {
+    "B": {
+      "item": "twindlingtweaks:reinforced_obsidian"
+    },
+    "I": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:reinforced_obsidian_fence_gate",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "twindlingtweaks:compressed_mud_block"
+    }
+  ],
+  "result": {
+    "id": "ttweaksdecor:compressed_mud_ball",
+    "count": 9
+  }
+}

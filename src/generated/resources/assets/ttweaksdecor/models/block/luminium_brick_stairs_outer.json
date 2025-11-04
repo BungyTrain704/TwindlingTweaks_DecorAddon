@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "ttweaksdecor:block/luminium_bricks",
+    "side": "ttweaksdecor:block/luminium_bricks",
+    "top": "ttweaksdecor:block/luminium_bricks"
+  }
+}

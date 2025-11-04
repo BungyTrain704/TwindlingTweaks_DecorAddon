@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ttweaksdecor:block/luminium_pillar_slab"
+    },
+    "type=double": {
+      "model": "ttweaksdecor:block/cut_luminium_pillar"
+    },
+    "type=top": {
+      "model": "ttweaksdecor:block/luminium_pillar_slab_top"
+    }
+  }
+}

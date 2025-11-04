@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "IBI"
+  ],
+  "key": {
+    "B": {
+      "item": "twindlingtweaks:alluminite_block"
+    },
+    "I": {
+      "item": "twindlingtweaks:alluminite_ingot"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:alluminite_fence_gate",
+    "count": 1
+  }
+}

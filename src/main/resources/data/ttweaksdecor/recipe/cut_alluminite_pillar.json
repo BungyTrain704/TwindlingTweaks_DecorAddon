@@ -1,0 +1,15 @@
+{
+  "type": "twindlingtweaks:filtering",
+  "id": "twindlingtweaks:filtering",
+  "group": "twindlingtweaks:filterer_recipes",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ttweaksdecor:alluminite_pillar"
+    }
+  ],
+  "output": {
+    "id": "ttweaksdecor:cut_alluminite_pillar",
+    "Count": 1
+  }
+}

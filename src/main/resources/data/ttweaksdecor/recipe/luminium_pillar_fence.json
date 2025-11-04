@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BIB",
+    "BIB"
+  ],
+  "key": {
+    "B": {
+      "item": "ttweaksdecor:luminium_pillar"
+    },
+    "I": {
+      "item": "twindlingtweaks:luminium_gem"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:luminium_pillar_fence",
+    "count": 3
+  }
+}

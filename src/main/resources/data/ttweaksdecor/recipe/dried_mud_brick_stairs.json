@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ttweaksdecor:dried_mud_bricks"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:dried_mud_brick_stairs",
+    "count": 4
+  }
+}

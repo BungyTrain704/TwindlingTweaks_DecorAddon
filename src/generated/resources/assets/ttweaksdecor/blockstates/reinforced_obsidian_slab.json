@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ttweaksdecor:block/reinforced_obsidian_slab"
+    },
+    "type=double": {
+      "model": "twindlingtweaks:block/reinforced_obsidian"
+    },
+    "type=top": {
+      "model": "ttweaksdecor:block/reinforced_obsidian_slab_top"
+    }
+  }
+}

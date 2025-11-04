@@ -1,0 +1,30 @@
+{
+  "values": [
+    "ttweaksdecor:alluminite_bricks",
+    "ttweaksdecor:alluminite_brick_slab",
+    "ttweaksdecor:alluminite_brick_stairs",
+    "ttweaksdecor:alluminite_brick_wall",
+    "ttweaksdecor:alluminite_brick_button",
+    "ttweaksdecor:alluminite_brick_pressure_plate",
+    "ttweaksdecor:alluminite_brick_fence",
+    "ttweaksdecor:alluminite_brick_fence_gate",
+    "ttweaksdecor:cut_alluminite_pillar",
+    "ttweaksdecor:alluminite_pillar",
+    "ttweaksdecor:alluminite_pillar_slab",
+    "ttweaksdecor:alluminite_pillar_stairs",
+    "ttweaksdecor:alluminite_pillar_wall",
+    "ttweaksdecor:alluminite_pillar_button",
+    "ttweaksdecor:alluminite_pillar_pressure_plate",
+    "ttweaksdecor:alluminite_pillar_fence",
+    "ttweaksdecor:alluminite_pillar_fence_gate",
+    "ttweaksdecor:alluminite_stairs",
+    "ttweaksdecor:alluminite_slab",
+    "ttweaksdecor:alluminite_button",
+    "ttweaksdecor:alluminite_pressure_plate",
+    "ttweaksdecor:alluminite_fence",
+    "ttweaksdecor:alluminite_fence_gate",
+    "ttweaksdecor:alluminite_wall",
+    "ttweaksdecor:alluminite_door",
+    "ttweaksdecor:alluminite_trapdoor"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ttweaksdecor:block/alluminite_slab"
+    },
+    "type=double": {
+      "model": "twindlingtweaks:block/alluminite_block"
+    },
+    "type=top": {
+      "model": "ttweaksdecor:block/alluminite_slab_top"
+    }
+  }
+}

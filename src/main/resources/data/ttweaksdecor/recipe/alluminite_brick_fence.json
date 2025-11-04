@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BIB",
+    "BIB"
+  ],
+  "key": {
+    "B": {
+      "item": "ttweaksdecor:alluminite_bricks"
+    },
+    "I": {
+      "item": "twindlingtweaks:alluminite_ingot"
+    }
+  },
+  "result": {
+    "id": "ttweaksdecor:alluminite_brick_fence",
+    "count": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ttweaksdecor:block/dried_mud_slab"
+    },
+    "type=double": {
+      "model": "twindlingtweaks:block/dried_mud_block"
+    },
+    "type=top": {
+      "model": "ttweaksdecor:block/dried_mud_slab_top"
+    }
+  }
+}
